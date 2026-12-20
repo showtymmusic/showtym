@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://showtym.netlify.app/sitemap.xml
